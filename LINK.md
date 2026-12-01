@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://phys-suzuki-building-labor.trycloudflare.com
+الرابط الحالي المباشر: https://pot-latino-mhz-radar.trycloudflare.com
 
-آخر تحديث: 2026-12-01 15:42 UTC — تشغيل رقم 46680939125
+آخر تحديث: 2026-12-01 21:32 UTC — تشغيل رقم 46749698840
