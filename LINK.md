@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://produced-telescope-review-murray.trycloudflare.com
+الرابط الحالي المباشر: https://proposition-bobby-entries-lexmark.trycloudflare.com
 
-آخر تحديث: 2026-12-02 08:13 UTC — تشغيل رقم 46839099548
+آخر تحديث: 2026-12-02 13:34 UTC — تشغيل رقم 46892575348
