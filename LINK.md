@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://noticed-bureau-jonathan-locations.trycloudflare.com
+الرابط الحالي المباشر: https://registered-cake-tire-moving.trycloudflare.com
 
-آخر تحديث: 2026-12-05 03:09 UTC — تشغيل رقم 47471537452
+آخر تحديث: 2026-12-05 08:59 UTC — تشغيل رقم 47501789977
