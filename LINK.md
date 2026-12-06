@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://ion-representing-frame-validation.trycloudflare.com
+الرابط الحالي المباشر: https://sent-adapted-stable-ensemble.trycloudflare.com
 
-آخر تحديث: 2026-12-05 19:48 UTC — تشغيل رقم 47561534871
+آخر تحديث: 2026-12-06 01:22 UTC — تشغيل رقم 47592623498
