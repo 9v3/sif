@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://construction-promised-kevin-depends.trycloudflare.com
+الرابط الحالي المباشر: https://tuition-glenn-april-knows.trycloudflare.com
 
-آخر تحديث: 2026-12-17 23:17 UTC — تشغيل رقم 50181310593
+آخر تحديث: 2026-12-18 04:37 UTC — تشغيل رقم 50225912673
