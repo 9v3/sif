@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://bolt-space-southampton-designed.trycloudflare.com
+الرابط الحالي المباشر: https://ready-marilyn-attached-supporters.trycloudflare.com
 
-آخر تحديث: 2026-12-20 12:49 UTC — تشغيل رقم 50626894711
+آخر تحديث: 2026-12-20 18:07 UTC — تشغيل رقم 50660803753
