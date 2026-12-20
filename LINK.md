@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://ready-marilyn-attached-supporters.trycloudflare.com
+الرابط الحالي المباشر: https://colleges-mothers-competitors-accommodations.trycloudflare.com
 
-آخر تحديث: 2026-12-20 18:07 UTC — تشغيل رقم 50660803753
+آخر تحديث: 2026-12-20 23:27 UTC — تشغيل رقم 50694596652
