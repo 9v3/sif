@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://polar-tiles-resumes-voltage.trycloudflare.com
+الرابط الحالي المباشر: https://proteins-one-mounted-represented.trycloudflare.com
 
-آخر تحديث: 2026-12-21 04:48 UTC — تشغيل رقم 50730458644
+آخر تحديث: 2026-12-21 10:08 UTC — تشغيل رقم 50776827697
