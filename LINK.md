@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://novels-harvey-raised-names.trycloudflare.com
+الرابط الحالي المباشر: https://teaches-plastic-intranet-verified.trycloudflare.com
 
-آخر تحديث: 2026-12-24 08:38 UTC — تشغيل رقم 51547060413
+آخر تحديث: 2026-12-24 14:03 UTC — تشغيل رقم 51599486136
