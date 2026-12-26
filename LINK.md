@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://avatar-edge-environment-downloading.trycloudflare.com
+الرابط الحالي المباشر: https://gathered-lakes-depth-manhattan.trycloudflare.com
 
-آخر تحديث: 2026-12-25 22:13 UTC — تشغيل رقم 51855681917
+آخر تحديث: 2026-12-26 03:34 UTC — تشغيل رقم 51890937054
