@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://estimation-burning-during-earliest.trycloudflare.com
+الرابط الحالي المباشر: https://tan-calls-curtis-happens.trycloudflare.com
 
-آخر تحديث: 2026-12-31 18:52 UTC — تشغيل رقم 53020212574
+آخر تحديث: 2027-01-01 00:12 UTC — تشغيل رقم 53060282344
