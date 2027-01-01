@@ -2,6 +2,6 @@
 
 الرابط الدائم: **https://9v3.github.io/sif/** (يحوّلك تلقائياً إلى الرابط الحالي)
 
-الرابط الحالي المباشر: https://tan-calls-curtis-happens.trycloudflare.com
+الرابط الحالي المباشر: https://contemporary-entire-parliament-qualify.trycloudflare.com
 
-آخر تحديث: 2027-01-01 00:12 UTC — تشغيل رقم 53060282344
+آخر تحديث: 2027-01-01 05:32 UTC — تشغيل رقم 53094907935
